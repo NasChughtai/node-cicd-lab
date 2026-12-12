@@ -30,11 +30,20 @@ function displayStudent(student) {
     console.log("Application executed successfully!");
 }
 
+function getGrade(marks) {
+    if (marks >= 80) return "A";
+    if (marks >= 70) return "B";
+    if (marks >= 60) return "C";
+    if (marks >= 50) return "D";
+    return "F";
+}
+
 if (require.main === module) {
     displayStudent(student);
 }
 
 module.exports = {
     getStudentInfo,
-    displayStudent
+    displayStudent,
+    getGrade
 };
