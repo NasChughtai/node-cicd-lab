@@ -2,9 +2,6 @@ const { getStudentInfo, getGrade } = require('./app');
 const test = require('node:test');
 const assert = require('node:assert');
 
-const { getStudentInfo } = require('./app');
-
-
 test('Grade A for 80 and above', () => {
     assert.strictEqual(getGrade(80), 'A');
     assert.strictEqual(getGrade(90), 'A');
@@ -26,8 +23,6 @@ test('Grade D for 50 to 59', () => {
 test('Grade F below 50', () => {
     assert.strictEqual(getGrade(49), 'F');
 });
-
-
 
 test('Student ID should be correct', () => {
     const student = {
@@ -71,6 +66,4 @@ test('Student semester should be correct', () => {
     };
     const result = getStudentInfo(student);
     assert.strictEqual(result.semester, 6);
-
-
 });
