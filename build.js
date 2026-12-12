@@ -27,6 +27,8 @@ const productionConfig = {
     version: project.version,
     description: project.description,
     main: 'app.js',
+    buildDate: new Date().toISOString(),
+    commit: process.env.GITHUB_SHA || 'local-build',
     scripts: {
         start: 'node app.js'
     }
