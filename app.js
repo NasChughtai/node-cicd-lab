@@ -7,7 +7,7 @@ const student = {
 
 function getStudentInfo(student) {
     return {
-        id: student.id + 1,
+        id: student.id,
         name: student.name,
         course: student.course,
         semester: student.semester
